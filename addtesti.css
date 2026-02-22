@@ -1,0 +1,238 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85); 
+    backdrop-filter: blur(5px);
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 30px; 
+    overflow-y: auto; 
+}
+
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.feedback-container {
+    background: #111e31;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px; 
+    position: relative;
+    border: 1px solid rgba(86, 207, 202, 0.3);
+    margin: auto; 
+    padding: 30px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.modal-header h3 {
+    font-size: 1.6rem; 
+    margin: 0;
+}
+
+#closeModalBtn {
+  padding-bottom: 12px;
+  padding-left: 10px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#closeModalBtn:hover {
+    color: #ff4d4d;
+}
+
+
+
+
+.feedback-form-box {
+    background: #111e31; 
+    border-radius: 15px;
+    width: 100%;
+}
+
+
+.modal-header h3 {
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.modal-header h3 span {
+    color: #56cfca; 
+}
+
+
+#testimonialForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+
+#testimonialForm input, 
+#testimonialForm textarea, 
+#testimonialForm select {
+    width: 100%;
+    padding: 1rem;
+    background: #0f172a; 
+    border: 1px solid #1e293b;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+
+#testimonialForm input:focus, 
+#testimonialForm textarea:focus, 
+#testimonialForm select:focus {
+    border-color: #56cfca;
+    box-shadow: 0 0 8px rgba(86, 207, 202, 0.2);
+}
+
+#testimonialForm textarea {
+    height: 120px;
+    resize: none; 
+}
+
+
+#submitFeedback {
+    margin-top: 10px;
+    background: transparent;
+    border: 2px solid #56cfca;
+    color: #56cfca;
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.4s;
+    align-self: center; 
+    width: 100%; 
+}
+
+#submitFeedback:hover {
+    background: #56cfca;
+    color: #0f172a;
+    transform: scale(1.02);
+}
+
+
+
+
+.modal-overlay.active .feedback-container {
+    animation: slideDown 0.4s ease forwards;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+.testimonial-section-wrapper {
+    width: 100%;
+    margin: 3rem auto;
+    padding: 0 9%;
+}
+
+.testimonial-section-wrapper p {
+  color: #8892b0;
+}
+
+
+.feedback-scroll-container {
+    max-height: 400px; 
+    overflow-y: auto;
+    padding-right: 15px;
+    border: 1px solid rgba(86, 207, 202, 0.1);
+    border-radius: 15px;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+
+.feedback-scroll-container::-webkit-scrollbar {
+    width: 6px;
+}
+.feedback-scroll-container::-webkit-scrollbar-thumb {
+    background: #56cfca;
+    border-radius: 10px;
+}
+
+.testimonial-section-wrapper h3{
+  color: white;
+  margin-bottom: 20px;
+}
+
+
+.testimonial-card {
+    padding: 1.2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.testimonial-card h4 {
+    font-size: 1.1rem; 
+    color: #56cfca;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 12px;
+}
+
+.testimonial-card p {
+    font-size: 0.9rem; 
+    color: #cbd5e1;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+
+.testimonial-card .stars {
+    font-size: 0.8rem; 
+    color: #56cfca;
+}
+
+
+
+
+
+
+/* MY MAP CSS*/
+
+
+#map {
+    width: 100%;
+    border: 1px solid var(--border-glass);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.leaflet-control-container {
+    z-index: 1;
+}
+
+#closeMapBtn{
+    color: white;
+    margin-bottom: 16px;
+    font-size: 30px;
+}
